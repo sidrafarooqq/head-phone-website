@@ -1,0 +1,18 @@
+“Build a fully responsive, modern 3D-animated headphone product website using vanilla HTML, CSS, and JavaScript. Use Three.js for the 3D headphone model with subtle rotation and hover interactions, and use GSAP (with ScrollTrigger) or ScrollReveal for smooth scroll and UI animations. Dark futuristic theme, premium tech look, glassmorphism, soft shadows, neon highlights, and smooth transitions. Sections: hero (rotating 3D headphone, bold title, tagline, CTA), features, specifications, gallery, pricing, customer reviews, and contact/checkout. Optimize for performance, accessibility, SEO, and mobile. Provide modular, well-commented code structure and assets instructions.”
+
+Detailed version (copy-paste ready):
+“Create a fully responsive, high-performance headphone product website using plain HTML, CSS, and JavaScript (no frameworks). Requirements:
+
+3D model & interactions: integrate a 3D headphone model with Three.js (GLTF/GLB loader). The model should slowly rotate on idle, slightly tilt on hover, and respond to simple mouse drag. Provide fallback static images for low-power devices.
+
+Animations: use GSAP + ScrollTrigger (or ScrollReveal) for entrance animations, parallax, and smooth scroll effects (avoid React/Framer Motion). Keep animations GPU-friendly and optional for reduced-motion preferences.
+
+Design & theme: dark futuristic premium aesthetic, clean/minimal layout, glassmorphism panels, soft shadows, neon accent highlights, and subtle micro-interactions (button hover, card lift). Mobile-first responsive breakpoints.
+
+Pages / Sections: Hero (3D headphone, product name, short premium tagline, primary CTA), Key Features (icons + short copy), Specifications (table or cards), Product Gallery (lightbox images + 3D preview), Pricing & Variants (toggle color/wireless options), Customer Reviews (carousel), FAQ, Contact / Buy CTA, and Footer (socials, legal).
+
+Performance & SEO: lazy-load images and the 3D model, use efficient texture sizes, compress assets, implement semantic HTML, meta tags, structured data (Product schema), and accessible markup (ARIA, keyboard nav).
+
+Code quality: modular file structure (index.html, css/, js/, assets/), ES6 modules, well-commented code, progressive enhancement and graceful fallback if WebGL unavailable. Include a README with build/run steps, list of external libs used, and recommended file formats for 3D assets.
+
+Extras (optional): color/theme switch (dark/light), simple add-to-cart mockup, animated price badge, and A/B friendly CTA variations.”
